@@ -1,0 +1,6 @@
+{
+  "name": "NexLens Studio X",
+  "description": "Offline premium advanced image editor and design tool suite.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
